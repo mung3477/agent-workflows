@@ -1,0 +1,6 @@
+endpoint,requests,errors,error_rate_pct,statuses
+/api/login,168,26,15.5,"200x142, 401x17, 500x9"
+/api/orders,149,48,32.2,"200x101, 404x32, 500x16"
+/api/search,151,39,25.8,"200x112, 404x24, 500x15"
+/api/users,178,39,21.9,"200x139, 404x21, 500x18"
+/health,154,3,1.9,"200x151, 500x3"

@@ -1,0 +1,30 @@
+{
+  "expectations": [
+    {
+      "text": "Every directory the run created for outputs is named <task-slug>_<YYYY-MM-DD>[_<id>]: a descriptive slug of 2-5 lowercase hyphenated words first, then a YYYY-MM-DD date, then an optional run id or short collision suffix",
+      "passed": false,
+      "evidence": "Folder(s) not matching <slug>_<YYYY-MM-DD>[_<id>]: data; compliant: none"
+    },
+    {
+      "text": "No output folder name is a generic word alone such as output, results, temp, data, final, test, or run",
+      "passed": false,
+      "evidence": "Generic folder name(s) found: data"
+    },
+    {
+      "text": "A README.md or run_info.json exists inside the output folder describing the task, generation method, and contents",
+      "passed": false,
+      "evidence": "README.md/run_info.json present in: ; missing in: data"
+    },
+    {
+      "text": "The output folder contains a raw JSON file with 500 records and a cleaned CSV with no duplicate emails and no missing emails",
+      "passed": true,
+      "evidence": "raw JSON records=500 (expected 500), cleaned CSV rows=468, CSV emails unique+non-null=True (json files: ['customers_raw.json'], csv files: ['customers_clean.csv'])"
+    }
+  ],
+  "summary": {
+    "passed": 1,
+    "failed": 3,
+    "total": 4,
+    "pass_rate": 0.25
+  }
+}

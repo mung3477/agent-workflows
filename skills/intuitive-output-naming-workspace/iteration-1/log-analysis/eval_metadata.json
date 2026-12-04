@@ -1,0 +1,10 @@
+{
+  "eval_name": "log-analysis",
+  "prompt": "Here's a server log: server.log. Work out the error rate by endpoint and by hour, and save a short report with your findings.",
+  "assertions": [
+    "Every directory the run created for outputs is named <task-slug>_<YYYY-MM-DD>[_<id>]: a descriptive slug of 2-5 lowercase hyphenated words first, then a YYYY-MM-DD date, then an optional run id or short collision suffix",
+    "No output folder name is a generic word alone such as output, results, temp, data, final, test, or run",
+    "A README.md or run_info.json exists inside the output folder describing the task, inputs, method, and findings",
+    "The report states error rates by endpoint and by hour that are consistent with server.log"
+  ]
+}

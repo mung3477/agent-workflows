@@ -1,0 +1,304 @@
+{
+  "meta": {
+    "timestamp": "2026-10-28T05:01:50+00:00",
+    "timezone": "UTC",
+    "python": "3.12.13 (main, Jun 11 2026, 04:03:26) [Clang 22.1.3 ]",
+    "platform": "Linux-5.15.0-186-generic-x86_64-with-glibc2.31",
+    "cpu": "Intel(R) Xeon(R) Gold 6336Y CPU @ 2.40GHz",
+    "seed": 20261028,
+    "sizes": [
+      1000,
+      10000,
+      100000
+    ],
+    "repeats": {
+      "1000": 10,
+      "10000": 5,
+      "100000": 3
+    },
+    "value_range": [
+      0,
+      10000000
+    ]
+  },
+  "runs": [
+    {
+      "size": 1000,
+      "algorithm": "quicksort",
+      "run": 1,
+      "seconds": 0.0017250310629606247
+    },
+    {
+      "size": 1000,
+      "algorithm": "mergesort",
+      "run": 1,
+      "seconds": 0.0015280675143003464
+    },
+    {
+      "size": 1000,
+      "algorithm": "quicksort",
+      "run": 2,
+      "seconds": 0.0018133828416466713
+    },
+    {
+      "size": 1000,
+      "algorithm": "mergesort",
+      "run": 2,
+      "seconds": 0.0015246402472257614
+    },
+    {
+      "size": 1000,
+      "algorithm": "quicksort",
+      "run": 3,
+      "seconds": 0.0017622346058487892
+    },
+    {
+      "size": 1000,
+      "algorithm": "mergesort",
+      "run": 3,
+      "seconds": 0.0015009967610239983
+    },
+    {
+      "size": 1000,
+      "algorithm": "quicksort",
+      "run": 4,
+      "seconds": 0.0018938817083835602
+    },
+    {
+      "size": 1000,
+      "algorithm": "mergesort",
+      "run": 4,
+      "seconds": 0.0015316205099225044
+    },
+    {
+      "size": 1000,
+      "algorithm": "quicksort",
+      "run": 5,
+      "seconds": 0.001806330867111683
+    },
+    {
+      "size": 1000,
+      "algorithm": "mergesort",
+      "run": 5,
+      "seconds": 0.001501929946243763
+    },
+    {
+      "size": 1000,
+      "algorithm": "quicksort",
+      "run": 6,
+      "seconds": 0.00173919927328825
+    },
+    {
+      "size": 1000,
+      "algorithm": "mergesort",
+      "run": 6,
+      "seconds": 0.0015171831473708153
+    },
+    {
+      "size": 1000,
+      "algorithm": "quicksort",
+      "run": 7,
+      "seconds": 0.0016831215471029282
+    },
+    {
+      "size": 1000,
+      "algorithm": "mergesort",
+      "run": 7,
+      "seconds": 0.0015051402151584625
+    },
+    {
+      "size": 1000,
+      "algorithm": "quicksort",
+      "run": 8,
+      "seconds": 0.001757180318236351
+    },
+    {
+      "size": 1000,
+      "algorithm": "mergesort",
+      "run": 8,
+      "seconds": 0.0015047835186123848
+    },
+    {
+      "size": 1000,
+      "algorithm": "quicksort",
+      "run": 9,
+      "seconds": 0.001709677278995514
+    },
+    {
+      "size": 1000,
+      "algorithm": "mergesort",
+      "run": 9,
+      "seconds": 0.001490904949605465
+    },
+    {
+      "size": 1000,
+      "algorithm": "quicksort",
+      "run": 10,
+      "seconds": 0.0018756790086627007
+    },
+    {
+      "size": 1000,
+      "algorithm": "mergesort",
+      "run": 10,
+      "seconds": 0.001501942053437233
+    },
+    {
+      "size": 10000,
+      "algorithm": "quicksort",
+      "run": 1,
+      "seconds": 0.02310824114829302
+    },
+    {
+      "size": 10000,
+      "algorithm": "mergesort",
+      "run": 1,
+      "seconds": 0.018499765545129776
+    },
+    {
+      "size": 10000,
+      "algorithm": "quicksort",
+      "run": 2,
+      "seconds": 0.023488406091928482
+    },
+    {
+      "size": 10000,
+      "algorithm": "mergesort",
+      "run": 2,
+      "seconds": 0.018561228178441525
+    },
+    {
+      "size": 10000,
+      "algorithm": "quicksort",
+      "run": 3,
+      "seconds": 0.024097531102597713
+    },
+    {
+      "size": 10000,
+      "algorithm": "mergesort",
+      "run": 3,
+      "seconds": 0.018458436243236065
+    },
+    {
+      "size": 10000,
+      "algorithm": "quicksort",
+      "run": 4,
+      "seconds": 0.023005490191280842
+    },
+    {
+      "size": 10000,
+      "algorithm": "mergesort",
+      "run": 4,
+      "seconds": 0.0185918090865016
+    },
+    {
+      "size": 10000,
+      "algorithm": "quicksort",
+      "run": 5,
+      "seconds": 0.024864058010280132
+    },
+    {
+      "size": 10000,
+      "algorithm": "mergesort",
+      "run": 5,
+      "seconds": 0.018581151962280273
+    },
+    {
+      "size": 100000,
+      "algorithm": "quicksort",
+      "run": 1,
+      "seconds": 0.310739423148334
+    },
+    {
+      "size": 100000,
+      "algorithm": "mergesort",
+      "run": 1,
+      "seconds": 0.23110972996801138
+    },
+    {
+      "size": 100000,
+      "algorithm": "quicksort",
+      "run": 2,
+      "seconds": 0.29427343141287565
+    },
+    {
+      "size": 100000,
+      "algorithm": "mergesort",
+      "run": 2,
+      "seconds": 0.23327276948839426
+    },
+    {
+      "size": 100000,
+      "algorithm": "quicksort",
+      "run": 3,
+      "seconds": 0.3184819994494319
+    },
+    {
+      "size": 100000,
+      "algorithm": "mergesort",
+      "run": 3,
+      "seconds": 0.16949986293911934
+    }
+  ],
+  "summary": [
+    {
+      "algorithm": "quicksort",
+      "size": 1000,
+      "repeats": 10,
+      "mean_seconds": 0.0017765718512237072,
+      "median_seconds": 0.0017597074620425701,
+      "min_seconds": 0.0016831215471029282,
+      "max_seconds": 0.0018938817083835602,
+      "stdev_seconds": 6.965555973005394e-05
+    },
+    {
+      "algorithm": "mergesort",
+      "size": 1000,
+      "repeats": 10,
+      "mean_seconds": 0.0015107208862900734,
+      "median_seconds": 0.0015049618668854237,
+      "min_seconds": 0.001490904949605465,
+      "max_seconds": 0.0015316205099225044,
+      "stdev_seconds": 1.3667414270981295e-05
+    },
+    {
+      "algorithm": "quicksort",
+      "size": 10000,
+      "repeats": 5,
+      "mean_seconds": 0.023712745308876036,
+      "median_seconds": 0.023488406091928482,
+      "min_seconds": 0.023005490191280842,
+      "max_seconds": 0.024864058010280132,
+      "stdev_seconds": 0.0007729075315411009
+    },
+    {
+      "algorithm": "mergesort",
+      "size": 10000,
+      "repeats": 5,
+      "mean_seconds": 0.018538478203117846,
+      "median_seconds": 0.018561228178441525,
+      "min_seconds": 0.018458436243236065,
+      "max_seconds": 0.0185918090865016,
+      "stdev_seconds": 5.7201790730251984e-05
+    },
+    {
+      "algorithm": "quicksort",
+      "size": 100000,
+      "repeats": 3,
+      "mean_seconds": 0.3078316180035472,
+      "median_seconds": 0.310739423148334,
+      "min_seconds": 0.29427343141287565,
+      "max_seconds": 0.3184819994494319,
+      "stdev_seconds": 0.012363461880281743
+    },
+    {
+      "algorithm": "mergesort",
+      "size": 100000,
+      "repeats": 3,
+      "mean_seconds": 0.21129412079850832,
+      "median_seconds": 0.23110972996801138,
+      "min_seconds": 0.16949986293911934,
+      "max_seconds": 0.23327276948839426,
+      "stdev_seconds": 0.03621104358485831
+    }
+  ]
+}

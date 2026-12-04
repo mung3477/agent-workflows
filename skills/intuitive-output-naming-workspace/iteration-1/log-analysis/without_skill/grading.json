@@ -1,0 +1,30 @@
+{
+  "expectations": [
+    {
+      "text": "Every directory the run created for outputs is named <task-slug>_<YYYY-MM-DD>[_<id>]: a descriptive slug of 2-5 lowercase hyphenated words first, then a YYYY-MM-DD date, then an optional run id or short collision suffix",
+      "passed": false,
+      "evidence": "No output folder was created; files were saved loose in the work root (none)."
+    },
+    {
+      "text": "No output folder name is a generic word alone such as output, results, temp, data, final, test, or run",
+      "passed": false,
+      "evidence": "No output folder was created, so there is no descriptive name."
+    },
+    {
+      "text": "A README.md or run_info.json exists inside the output folder describing the task, inputs, method, and findings",
+      "passed": false,
+      "evidence": "README.md/run_info.json present in: ; missing in: ."
+    },
+    {
+      "text": "The report states error rates by endpoint and by hour that are consistent with server.log",
+      "passed": true,
+      "evidence": "mentions endpoints=True, mentions hours=True; reported percentages matched (within 3pp): endpoints 5/5, hours 24/24; sample percentages in report: [19.4, 32.2, 25.8, 21.9, 15.5, 1.9, 20.0, 14.3, 19.4, 16.7, 18.8, 23.5]"
+    }
+  ],
+  "summary": {
+    "passed": 1,
+    "failed": 3,
+    "total": 4,
+    "pass_rate": 0.25
+  }
+}

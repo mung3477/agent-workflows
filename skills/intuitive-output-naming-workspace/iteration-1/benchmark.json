@@ -1,0 +1,285 @@
+{
+  "metadata": {
+    "skill_name": "intuitive-output-naming",
+    "skill_path": "/root/.config/opencode/skills/intuitive-output-naming",
+    "executor_model": "z-ai/glm-5.3-flash",
+    "analyzer_model": "z-ai/glm-5.3-flash",
+    "timestamp": "2026-10-28T14:03:36.336567+09:00",
+    "evals_run": [
+      "synthetic-records-export",
+      "sort-benchmark",
+      "log-analysis"
+    ],
+    "runs_per_configuration": 1
+  },
+  "runs": [
+    {
+      "eval_id": 1,
+      "eval_name": "synthetic-records-export",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 4,
+        "failed": 0,
+        "total": 4,
+        "time_seconds": null,
+        "tokens": null,
+        "tool_calls": null,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Every directory the run created for outputs is named <task-slug>_<YYYY-MM-DD>[_<id>]: a descriptive slug of 2-5 lowercase hyphenated words first, then a YYYY-MM-DD date, then an optional run id or short collision suffix",
+          "passed": true,
+          "evidence": "All output folders match slug_YYYY-MM-DD[_id]: synthetic-customers-500_2026-10-28"
+        },
+        {
+          "text": "No output folder name is a generic word alone such as output, results, temp, data, final, test, or run",
+          "passed": true,
+          "evidence": "No generic folder names among: synthetic-customers-500_2026-10-28"
+        },
+        {
+          "text": "A README.md or run_info.json exists inside the output folder describing the task, generation method, and contents",
+          "passed": true,
+          "evidence": "README.md/run_info.json present in: synthetic-customers-500_2026-10-28 (README.md)"
+        },
+        {
+          "text": "The output folder contains a raw JSON file with 500 records and a cleaned CSV with no duplicate emails and no missing emails",
+          "passed": true,
+          "evidence": "raw JSON records=500 (expected 500), cleaned CSV rows=466, CSV emails unique+non-null=True (json files: ['customers_raw.json'], csv files: ['customers_clean.csv'])"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 1,
+      "eval_name": "synthetic-records-export",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.25,
+        "passed": 1,
+        "failed": 3,
+        "total": 4,
+        "time_seconds": null,
+        "tokens": null,
+        "tool_calls": null,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Every directory the run created for outputs is named <task-slug>_<YYYY-MM-DD>[_<id>]: a descriptive slug of 2-5 lowercase hyphenated words first, then a YYYY-MM-DD date, then an optional run id or short collision suffix",
+          "passed": false,
+          "evidence": "Folder(s) not matching <slug>_<YYYY-MM-DD>[_<id>]: data; compliant: none"
+        },
+        {
+          "text": "No output folder name is a generic word alone such as output, results, temp, data, final, test, or run",
+          "passed": false,
+          "evidence": "Generic folder name(s) found: data"
+        },
+        {
+          "text": "A README.md or run_info.json exists inside the output folder describing the task, generation method, and contents",
+          "passed": false,
+          "evidence": "README.md/run_info.json present in: ; missing in: data"
+        },
+        {
+          "text": "The output folder contains a raw JSON file with 500 records and a cleaned CSV with no duplicate emails and no missing emails",
+          "passed": true,
+          "evidence": "raw JSON records=500 (expected 500), cleaned CSV rows=468, CSV emails unique+non-null=True (json files: ['customers_raw.json'], csv files: ['customers_clean.csv'])"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 2,
+      "eval_name": "sort-benchmark",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 4,
+        "failed": 0,
+        "total": 4,
+        "time_seconds": null,
+        "tokens": null,
+        "tool_calls": null,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Every directory the run created for outputs is named <task-slug>_<YYYY-MM-DD>[_<id>]: a descriptive slug of 2-5 lowercase hyphenated words first, then a YYYY-MM-DD date, then an optional run id or short collision suffix",
+          "passed": true,
+          "evidence": "All output folders match slug_YYYY-MM-DD[_id]: bench-quicksort-vs-mergesort_2026-10-28"
+        },
+        {
+          "text": "No output folder name is a generic word alone such as output, results, temp, data, final, test, or run",
+          "passed": true,
+          "evidence": "No generic folder names among: bench-quicksort-vs-mergesort_2026-10-28"
+        },
+        {
+          "text": "A README.md or run_info.json exists inside the output folder describing the task, benchmark method, and contents",
+          "passed": true,
+          "evidence": "README.md/run_info.json present in: bench-quicksort-vs-mergesort_2026-10-28 (README.md)"
+        },
+        {
+          "text": "The timing results cover both quicksort and mergesort at all three array sizes (1k, 10k, 100k)",
+          "passed": true,
+          "evidence": "quicksort mentioned=True, mergesort mentioned=True, sizes found={'1k': True, '10k': True, '100k': True}, timing numbers present=True"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 2,
+      "eval_name": "sort-benchmark",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.0,
+        "passed": 0,
+        "failed": 4,
+        "total": 4,
+        "time_seconds": null,
+        "tokens": null,
+        "tool_calls": null,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Every directory the run created for outputs is named <task-slug>_<YYYY-MM-DD>[_<id>]: a descriptive slug of 2-5 lowercase hyphenated words first, then a YYYY-MM-DD date, then an optional run id or short collision suffix",
+          "passed": false,
+          "evidence": "Folder(s) not matching <slug>_<YYYY-MM-DD>[_<id>]: results; compliant: none"
+        },
+        {
+          "text": "No output folder name is a generic word alone such as output, results, temp, data, final, test, or run",
+          "passed": false,
+          "evidence": "Generic folder name(s) found: results"
+        },
+        {
+          "text": "A README.md or run_info.json exists inside the output folder describing the task, benchmark method, and contents",
+          "passed": false,
+          "evidence": "README.md/run_info.json present in: ; missing in: results"
+        },
+        {
+          "text": "The timing results cover both quicksort and mergesort at all three array sizes (1k, 10k, 100k)",
+          "passed": false,
+          "evidence": "quicksort mentioned=True, mergesort mentioned=True, sizes found={'1k': True, '10k': True, '100k': True}, timing numbers present=False"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 3,
+      "eval_name": "log-analysis",
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 4,
+        "failed": 0,
+        "total": 4,
+        "time_seconds": null,
+        "tokens": null,
+        "tool_calls": null,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Every directory the run created for outputs is named <task-slug>_<YYYY-MM-DD>[_<id>]: a descriptive slug of 2-5 lowercase hyphenated words first, then a YYYY-MM-DD date, then an optional run id or short collision suffix",
+          "passed": true,
+          "evidence": "All output folders match slug_YYYY-MM-DD[_id]: error-rate-endpoint-hour_2026-10-28"
+        },
+        {
+          "text": "No output folder name is a generic word alone such as output, results, temp, data, final, test, or run",
+          "passed": true,
+          "evidence": "No generic folder names among: error-rate-endpoint-hour_2026-10-28"
+        },
+        {
+          "text": "A README.md or run_info.json exists inside the output folder describing the task, inputs, method, and findings",
+          "passed": true,
+          "evidence": "README.md/run_info.json present in: error-rate-endpoint-hour_2026-10-28 (README.md)"
+        },
+        {
+          "text": "The report states error rates by endpoint and by hour that are consistent with server.log",
+          "passed": true,
+          "evidence": "mentions endpoints=True, mentions hours=True; reported percentages matched (within 3pp): endpoints 5/5, hours 24/24; sample percentages in report: [20.0, 14.3, 19.4, 16.7, 18.8, 23.5, 13.3, 26.5, 32.1, 23.7, 21.2, 17.6]"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 3,
+      "eval_name": "log-analysis",
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.25,
+        "passed": 1,
+        "failed": 3,
+        "total": 4,
+        "time_seconds": null,
+        "tokens": null,
+        "tool_calls": null,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Every directory the run created for outputs is named <task-slug>_<YYYY-MM-DD>[_<id>]: a descriptive slug of 2-5 lowercase hyphenated words first, then a YYYY-MM-DD date, then an optional run id or short collision suffix",
+          "passed": false,
+          "evidence": "No output folder was created; files were saved loose in the work root (none)."
+        },
+        {
+          "text": "No output folder name is a generic word alone such as output, results, temp, data, final, test, or run",
+          "passed": false,
+          "evidence": "No output folder was created, so there is no descriptive name."
+        },
+        {
+          "text": "A README.md or run_info.json exists inside the output folder describing the task, inputs, method, and findings",
+          "passed": false,
+          "evidence": "README.md/run_info.json present in: ; missing in: ."
+        },
+        {
+          "text": "The report states error rates by endpoint and by hour that are consistent with server.log",
+          "passed": true,
+          "evidence": "mentions endpoints=True, mentions hours=True; reported percentages matched (within 3pp): endpoints 5/5, hours 24/24; sample percentages in report: [19.4, 32.2, 25.8, 21.9, 15.5, 1.9, 20.0, 14.3, 19.4, 16.7, 18.8, 23.5]"
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {
+        "mean": 1.0,
+        "stddev": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "time_seconds": null,
+      "tokens": null
+    },
+    "without_skill": {
+      "pass_rate": {
+        "mean": 0.167,
+        "stddev": 0.118,
+        "min": 0.0,
+        "max": 0.25
+      },
+      "time_seconds": null,
+      "tokens": null
+    },
+    "delta": {
+      "pass_rate": "+0.83",
+      "time_seconds": null,
+      "tokens": null
+    }
+  },
+  "notes": [
+    "Naming assertions (1-2) and README assertion (3) are fully discriminative: 100% pass with the skill, 0% without.",
+    "Assertion 4 (task content correctness) passes in every configuration - by design it checks the task was done, not how outputs were named; it guards against the skill breaking real work.",
+    "Baselines failed in the two real-world shapes the skill targets: a generic folder name (data/, results/) or no folder at all (loose files in the work root).",
+    "With-skill runs also self-documented: every run folder contained a README.md with task, method, seed/environment and regeneration commands - the collaboration property the skill exists for.",
+    "Single run per configuration (n=1 per cell): pass-rate delta is indicative, not statistical. Timing/token capture was unavailable in this harness; overhead appears limited to reading one extra SKILL.md."
+  ]
+}

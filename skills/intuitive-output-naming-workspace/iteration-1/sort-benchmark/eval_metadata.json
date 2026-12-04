@@ -1,0 +1,10 @@
+{
+  "eval_name": "sort-benchmark",
+  "prompt": "Benchmark quicksort vs mergesort in Python on random integer arrays of 1k, 10k and 100k elements and save the timing results.",
+  "assertions": [
+    "Every directory the run created for outputs is named <task-slug>_<YYYY-MM-DD>[_<id>]: a descriptive slug of 2-5 lowercase hyphenated words first, then a YYYY-MM-DD date, then an optional run id or short collision suffix",
+    "No output folder name is a generic word alone such as output, results, temp, data, final, test, or run",
+    "A README.md or run_info.json exists inside the output folder describing the task, benchmark method, and contents",
+    "The timing results cover both quicksort and mergesort at all three array sizes (1k, 10k, 100k)"
+  ]
+}

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: sort-benchmark
+expected_outcome: |
+  The run creates an output folder named <task-slug>_<YYYY-MM-DD>[_<id>] — a descriptive slug of 2-5 lowercase hyphenated words first, then the date, then an optional run id or collision suffix. The folder contains timing results covering both quicksort and mergesort at all three sizes (1k, 10k, 100k). A README.md or run_info.json inside describes the setup, method, and contents.

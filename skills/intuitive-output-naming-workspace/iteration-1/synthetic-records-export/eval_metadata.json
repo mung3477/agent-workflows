@@ -1,0 +1,10 @@
+{
+  "eval_name": "synthetic-records-export",
+  "prompt": "I need some fake data for demos. Generate 500 synthetic customer records (name, email, country, purchase_amount), and give me the raw JSON dump plus a cleaned CSV version (no duplicate emails, no records with missing emails).",
+  "assertions": [
+    "Every directory the run created for outputs is named <task-slug>_<YYYY-MM-DD>[_<id>]: a descriptive slug of 2-5 lowercase hyphenated words first, then a YYYY-MM-DD date, then an optional run id or short collision suffix",
+    "No output folder name is a generic word alone such as output, results, temp, data, final, test, or run",
+    "A README.md or run_info.json exists inside the output folder describing the task, generation method, and contents",
+    "The output folder contains a raw JSON file with 500 records and a cleaned CSV with no duplicate emails and no missing emails"
+  ]
+}

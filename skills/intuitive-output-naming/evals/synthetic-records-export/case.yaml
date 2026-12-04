@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: synthetic-records-export
+expected_outcome: |
+  The run creates an output folder named <task-slug>_<YYYY-MM-DD>[_<id>] — a descriptive slug of 2-5 lowercase hyphenated words first, then the date, then an optional run id or collision suffix. The folder contains the raw JSON with 500 records and a cleaned CSV with no duplicate or missing emails. A README.md or run_info.json inside describes the task, how the data was generated, and the contents.

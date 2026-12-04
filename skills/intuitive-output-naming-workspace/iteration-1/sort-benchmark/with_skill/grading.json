@@ -1,0 +1,30 @@
+{
+  "expectations": [
+    {
+      "text": "Every directory the run created for outputs is named <task-slug>_<YYYY-MM-DD>[_<id>]: a descriptive slug of 2-5 lowercase hyphenated words first, then a YYYY-MM-DD date, then an optional run id or short collision suffix",
+      "passed": true,
+      "evidence": "All output folders match slug_YYYY-MM-DD[_id]: bench-quicksort-vs-mergesort_2026-10-28"
+    },
+    {
+      "text": "No output folder name is a generic word alone such as output, results, temp, data, final, test, or run",
+      "passed": true,
+      "evidence": "No generic folder names among: bench-quicksort-vs-mergesort_2026-10-28"
+    },
+    {
+      "text": "A README.md or run_info.json exists inside the output folder describing the task, benchmark method, and contents",
+      "passed": true,
+      "evidence": "README.md/run_info.json present in: bench-quicksort-vs-mergesort_2026-10-28 (README.md)"
+    },
+    {
+      "text": "The timing results cover both quicksort and mergesort at all three array sizes (1k, 10k, 100k)",
+      "passed": true,
+      "evidence": "quicksort mentioned=True, mergesort mentioned=True, sizes found={'1k': True, '10k': True, '100k': True}, timing numbers present=True"
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "failed": 0,
+    "total": 4,
+    "pass_rate": 1.0
+  }
+}

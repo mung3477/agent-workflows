@@ -1,0 +1,6 @@
+endpoint,total_requests,client_errors_4xx,server_errors_5xx,errors_total,error_rate
+/api/orders,149,32,16,48,32.2%
+/api/search,151,24,15,39,25.8%
+/api/users,178,21,18,39,21.9%
+/api/login,168,17,9,26,15.5%
+/health,154,0,3,3,1.9%

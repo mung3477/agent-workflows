@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: log-analysis
+expected_outcome: |
+  The run creates an output folder named <task-slug>_<YYYY-MM-DD>[_<id>] — a descriptive slug of 2-5 lowercase hyphenated words first, then the date, then an optional run id or collision suffix. The folder contains a report stating error rates by endpoint and by hour, consistent with server.log. A README.md or run_info.json inside describes the findings, inputs, and method.
+context:
+  scaffold_script: place-files.sh
